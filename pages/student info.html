@@ -1,130 +1,81 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Information - Assignment Planner</title>
-
-    <link rel="stylesheet" href="../css/style.css">
-    <link rel="stylesheet" href="../css/form.css">
+    <title>Student Information</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../CSS/form.css">
 </head>
-
 <body>
 
-    <header>
-        <h1>Assignment Task Planner</h1>
-        <p>Student Information and Task Details</p>
-    </header>
-
+<header>
+    <h2>Assignment Planner</h2>
     <nav>
         <a href="index.html">Home</a>
-        <a href="calendar%20task.html">Calendar & Task List</a>
-        <a href="student-info.html">Student Info</a>
-        <a href="assignment%20index.html">Assignment Index</a>
+        <a href="calendar and task list.html">Calendar</a>
+        <a href="student info.html">Student Info</a>
+        <a href="assignment index.html">Assignments</a>
     </nav>
+</header>
 
-    <main>
+<section class="page-heading">
+    <h1>Student Information Form</h1>
+    <p>Enter your personal and academic details.</p>
+</section>
 
-        <section>
-            <h2>Student Information Form</h2>
+<div class="form-box">
 
-            <p>Please fill in your student information and assignment details.</p>
+    <h2>Student Details</h2>
 
-            <form id="studentForm">
+    <form id="studentForm">
 
-                <h3>Student Details</h3>
+        <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" id="studentName"
+                   placeholder="Enter your name" required>
+        </div>
 
-                <div class="form-group">
-                    <label for="studentName">Student Name:</label>
-                    <input type="text" id="studentName" name="studentName"
-                        placeholder="Enter your full name" minlength="3" required>
-                </div>
+        <div class="form-group">
+            <label>Roll Number</label>
+            <input type="text" id="rollNumber"
+                   placeholder="Enter roll number" required>
+        </div>
 
-                <div class="form-group">
-                    <label for="studentID">Student ID:</label>
-                    <input type="text" id="studentID" name="studentID"
-                        placeholder="Enter your student ID" required>
-                </div>
+        <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" id="email"
+                   placeholder="Enter email" required>
+        </div>
 
-                <div class="form-group">
-                    <label for="email">Email Address:</label>
-                    <input type="email" id="email" name="email"
-                        placeholder="example@gmail.com" required>
-                </div>
+        <div class="form-group">
+            <label>Department</label>
+            <select required>
+                <option value="">Select Department</option>
+                <option>Computer Engineering</option>
+                <option>Computer Science</option>
+                <option>Software Engineering</option>
+            </select>
+        </div>
 
-                <div class="form-group">
-                    <label for="course">Course Name:</label>
-                    <input type="text" id="course" name="course"
-                        placeholder="Enter your course" required>
-                </div>
+        <div class="form-group">
+            <label>Task Details</label>
+            <textarea rows="4"
+                      placeholder="Enter task details"
+                      required></textarea>
+        </div>
 
-                <h3>Assignment Details</h3>
+        <button type="submit">Submit Information</button>
 
-                <div class="form-group">
-                    <label for="subject">Subject:</label>
-                    <select id="subject" name="subject" required>
-                        <option value="">Select Subject</option>
-                        <option value="ICT">ICT</option>
-                        <option value="Programming">Programming</option>
-                        <option value="Physics">Physics</option>
-                        <option value="Mathematics">Mathematics</option>
-                        <option value="English">English</option>
-                    </select>
-                </div>
+    </form>
 
-                <div class="form-group">
-                    <label for="assignmentTitle">Assignment Title:</label>
-                    <input type="text" id="assignmentTitle"
-                        name="assignmentTitle"
-                        placeholder="Enter assignment title" required>
-                </div>
+    <p id="message"></p>
 
-                <div class="form-group">
-                    <label for="dueDate">Due Date:</label>
-                    <input type="date" id="dueDate" name="dueDate" required>
-                </div>
+</div>
 
-                <div class="form-group">
-                    <label for="priority">Priority:</label>
-                    <select id="priority" name="priority" required>
-                        <option value="">Select Priority</option>
-                        <option value="High">High</option>
-                        <option value="Medium">Medium</option>
-                        <option value="Low">Low</option>
-                    </select>
-                </div>
+<footer>
+    <p>© 2026 Assignment and Task Planner</p>
+</footer>
 
-                <div class="form-group">
-                    <label for="status">Assignment Status:</label>
-                    <select id="status" name="status" required>
-                        <option value="">Select Status</option>
-                        <option value="Not Started">Not Started</option>
-                        <option value="In Progress">In Progress</option>
-                        <option value="Completed">Completed</option>
-                    </select>
-                </div>
-
-                <div class="form-group">
-                    <label for="details">Additional Task Details:</label>
-                    <textarea id="details" name="details" rows="5"
-                        placeholder="Enter additional assignment details"></textarea>
-                </div>
-
-                <button type="submit">Submit Information</button>
-                <button type="reset">Reset Form</button>
-
-            </form>
-        </section>
-
-    </main>
-
-    <footer>
-        <p>&copy; 2026 Assignment Task Planner</p>
-        <p>Organize Your Tasks, Manage Your Time!</p>
-    </footer>
-
-    <script src="../javascript/script.js"></script>
+<script src="../JavaScript/script.js"></script>
 
 </body>
 </html>
