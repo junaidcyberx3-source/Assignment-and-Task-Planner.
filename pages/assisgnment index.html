@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment Index</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header>
+    <h2>Assignment Planner</h2>
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="calendar%20and%20task%20list.html">Calendar</a>
+        <a href="student%20info.html">Student Info</a>
+        <a href="assignment%20index.html">Assignments</a>
+    </nav>
+</header>
+
+<section class="page-heading">
+    <h1>Assignment Index</h1>
+    <p>Manage your coursework and track progress.</p>
+</section>
+
+<div class="container">
+    <table>
+        <tr>
+            <th>Course Content</th>
+            <th>Subject Per Day</th>
+            <th>Status</th>
+        </tr>
+
+        <tr>
+            <td>HTML Assignment</td>
+            <td>Monday</td>
+            <td><select class="progress" aria-label="Status"><option>Pending</option><option>In Progress</option><option selected>Completed</option></select></td>
+        </tr>
+
+        <tr>
+            <td>CSS Practice</td>
+            <td>Tuesday</td>
+            <td><select class="progress" aria-label="Status"><option>Pending</option><option selected>In Progress</option><option>Completed</option></select></td>
+        </tr>
+
+        <tr>
+            <td>C++ Programming</td>
+            <td>Wednesday</td>
+            <td><select class="progress" aria-label="Status"><option selected>Pending</option><option>In Progress</option><option>Completed</option></select></td>
+        </tr>
+
+        <tr>
+            <td>ICT Project</td>
+            <td>Thursday</td>
+            <td><select class="progress" aria-label="Status"><option>Pending</option><option selected>In Progress</option><option>Completed</option></select></td>
+        </tr>
+    </table>
+
+    <p id="progressText"></p>
+    <div class="progress-track"><div id="progressBar"></div></div>
+</div>
+
+<footer>
+    <p>© 2026 Assignment and Task Planner</p>
+</footer>
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>

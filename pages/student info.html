@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/form.css">
+</head>
+<body>
+
+<header>
+    <h2>Assignment Planner</h2>
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="calendar%20and%20task%20list.html">Calendar</a>
+        <a href="student%20info.html">Student Info</a>
+        <a href="assignment%20index.html">Assignments</a>
+    </nav>
+</header>
+
+<section class="page-heading">
+    <h1>Student Information Form</h1>
+    <p>Enter your personal and academic details.</p>
+</section>
+
+<div class="form-box">
+
+    <h2>Student Details</h2>
+
+    <form id="studentForm">
+
+        <div class="form-group">
+            <label for="studentName">Full Name</label>
+            <input type="text" id="studentName"
+                   placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="rollNumber">Roll Number</label>
+            <input type="text" id="rollNumber"
+                   placeholder="Enter roll number" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email"
+                   placeholder="Enter email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="department">Department</label>
+            <select id="department" required>
+                <option value="">Select Department</option>
+                <option>Computer Engineering</option>
+                <option>Computer Science</option>
+                <option>Software Engineering</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="taskDetails">Task Details</label>
+            <textarea id="taskDetails" rows="4"
+                      placeholder="Enter task details"
+                      required></textarea>
+        </div>
+
+        <button type="submit">Submit Information</button>
+
+    </form>
+
+    <p id="message"></p>
+
+</div>
+
+<footer>
+    <p>© 2026 Assignment and Task Planner</p>
+</footer>
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>
